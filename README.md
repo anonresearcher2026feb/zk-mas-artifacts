@@ -56,7 +56,7 @@ snarkjs r1cs info reputation_proof.r1cs
 | Proof Generation | 580ms ± 4ms | n=50, Node.js/snarkjs |
 | On-chain Verification | 407,576 gas | Groth16 O(1) |
 | Semaphore Signal | 178,234 gas | Anonymous voting |
-| Full Coordination | 801,231 gas | ~$0.20 at 0.1 gwei |
+| Full Coordination | 801,231 gas | Chain-agnostic |
 | Circuit Constraints | 586 | Poseidon + GreaterEqThan |
 
 ## Security Properties
